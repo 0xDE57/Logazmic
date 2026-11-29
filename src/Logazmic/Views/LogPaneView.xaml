@@ -73,7 +73,8 @@
                   GridLinesVisibility="{Binding  Source={x:Static settings:LogazmicSettings.Instance}, Path=GridLinesVisibility}"
                   FontSize="{Binding Source={x:Static settings:LogazmicSettings.Instance}, Path=GridFontSize}"
                   CellStyle="{StaticResource CellStyle}" RowStyle="{StaticResource RowStyle}"
-                  controls:DataGridBehavior.Autoscroll="{Binding AutoScroll}">
+                  controls:DataGridBehavior.Autoscroll="{Binding AutoScroll}"
+                  controls:DataGridBehavior.HideableColumns="True">
             <DataGrid.Resources>
                 <Style TargetType="TextBlock">
                     <Setter Property="Foreground" Value="Red" />
